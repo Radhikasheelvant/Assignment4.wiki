@@ -15,16 +15,16 @@ Stone Not present    34
 Name: target, dtype: int64
 
 #Ans - As Stone present are 45 and Stone Not present are 34
-#so the Data is imbalance
+#so the Data is an imbalance
 
-2.	 if it is imbalaced perform operation to make data balanced
+2.	 if it is imbalanced perform an operation to make data balanced
 Ans - 
 
 3.	Feature encoding
 Ans - encoded_df = pd.get_dummies(k, columns=['target'])
 print(encoded_df.head())
 a = encoded_df['target_Stone Not present'].value_counts()
-# print the value counts
+
 print('Value counts:')
 print(a)
 X = encoded_df.drop('target_Stone Not present', axis=1)
